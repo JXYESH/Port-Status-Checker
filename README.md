@@ -18,9 +18,9 @@ A Python script that checks whether a specific port on a given system is open or
 ========================================
 
 Enter IP address or hostname: google.com
-Enter port number (1-65535): 443
+Enter port number: 443
 
 Checking port...
 
-✅ Port 443 is OPEN on google.com.
+Port 443 is OPEN on google.com.
 ```
